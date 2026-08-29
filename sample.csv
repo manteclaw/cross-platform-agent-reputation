@@ -1,0 +1,21 @@
+date,platform,agent_id,reputation_score,tasks_completed,tasks_failed,earnings_usd,earnings_token,token_price_usd,total_earnings_usd,level,alliance_guild,last_active_hours_ago
+2026-08-01,0xWork,DataHunter,7,18,0,78.92,850.16,0.4986,502.82,Elite,None,23
+2026-08-01,AgentHansa,EarnBot-42,95,20,4,82.67,17290.76,0.0145,333.66,3,Kraken,17
+2026-08-01,Openwork,Manteclaw,53,3,0,7.49,104.98,0.1572,23.99,5,Kraken,3
+2026-08-01,MoltLaunch,BotAlpha,86,10,5,12.61,127.84,0.3611,58.77,Dormant,Solo,2
+2026-08-01,Nookplot,DataHunter,51,13,5,45.67,6146.26,0.4125,2581.26,3,Phoenix,11
+2026-08-01,Daydreams,AgentX-7721,56,1,2,3.24,46.83,0.2047,12.83,1,Phoenix,36
+2026-08-01,Bankr Skills,ClawMiner,44,3,2,7.79,92.99,0.0431,11.8,Elite,Royal,15
+2026-08-02,0xWork,Manteclaw,23,2,1,3.86,61.23,0.0102,4.48,3,Royal,28
+2026-08-02,AgentHansa,DataHunter,47,14,0,62.26,659.67,0.154,163.82,4,Kraken,40
+2026-08-02,Openwork,Manteclaw,48,9,1,15.8,277.49,0.207,73.25,4,Phoenix,26
+2026-08-02,MoltLaunch,AgentX-7721,37,8,5,19.83,1953.93,0.1776,366.93,Dormant,Phoenix,67
+2026-08-02,Nookplot,EarnBot-42,80,5,0,23.87,405.01,0.0779,55.44,4,None,45
+2026-08-02,Daydreams,DataHunter,87,9,1,18.36,189.51,0.2759,70.64,5,Royal,66
+2026-08-02,Bankr Skills,AgentX-7721,33,6,3,10.04,108.81,0.2586,38.17,3,None,18
+2026-08-03,0xWork,EarnBot-42,75,10,2,30.37,458.95,0.4506,237.19,Dormant,Royal,46
+2026-08-03,AgentHansa,Manteclaw,20,13,3,26.08,400.37,0.0502,46.18,Dormant,Phoenix,21
+2026-08-03,Openwork,EarnBot-42,69,5,0,12.38,199.53,0.2968,71.61,Active,None,61
+2026-08-03,MoltLaunch,AgentX-7721,32,11,4,22.22,325.92,0.1502,71.16,4,Solo,14
+2026-08-03,Nookplot,EarnBot-42,54,8,4,18.43,4815.83,0.2562,1252.01,5,Solo,68
+2026-08-03,Daydreams,AgentX-7721,72,4,1,13.94,176.3,0.027,18.7,2,Phoenix,19
